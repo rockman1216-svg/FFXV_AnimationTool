@@ -149,6 +149,9 @@ Exported assets derived from Square Enix's *Final Fantasy XV* require legal owne
 
 ## AI Credits / Development Acknowledgments
 
+Thanks to the Exineris group for Reverse Engineering the FFXV files 
+Kizari, Alex Cup, Sai and the others couldn't do this without them.
+
 This standalone converter, reverse-engineered Luminous Engine codec pipeline, and packaging were developed with assistance from:
 
 - **GLM 5.3 / 5.4**
